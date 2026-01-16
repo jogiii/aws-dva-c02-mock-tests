@@ -2,6 +2,25 @@
 
 A React-based mock test application for AWS Developer Associate (DVA-C02) certification exam preparation.
 
+## Screenshots
+
+### Home Page
+View available mock tests and track your progress with statistics.
+
+![Home Page](screenshots/home.png)
+
+### Test Page
+Take mock tests with a timed interface and easy navigation between questions.
+
+![Test Page](screenshots/test.png)
+
+### Performance Analysis
+Comprehensive analytics with charts showing your score progress, pass/fail distribution, and performance by test.
+
+![Analysis Page 1](screenshots/analysis-1.png)
+
+![Analysis Page 2](screenshots/analysis-2.png)
+
 ## Features
 
 - **6 Mock Tests**: 387 questions divided into 6 unique mock tests (no questions repeated across tests)
