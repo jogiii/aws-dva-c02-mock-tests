@@ -1,0 +1,15 @@
+{
+  "totalQuestions": 387,
+  "totalMockTests": 6,
+  "questionsPerTest": [
+    65,
+    65,
+    65,
+    64,
+    64,
+    64
+  ],
+  "multiSelectQuestions": 53,
+  "singleSelectQuestions": 334,
+  "questionsWithImages": 15
+}

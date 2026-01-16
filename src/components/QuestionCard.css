@@ -1,0 +1,163 @@
+.question-card {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.question-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+  color: #232f3e;
+}
+
+.multi-select-badge {
+  font-size: 0.75rem;
+  padding: 0.25rem 0.75rem;
+  background: #fef3c7;
+  color: #92400e;
+  border-radius: 20px;
+  font-weight: 500;
+}
+
+.question-text {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #232f3e;
+  margin-bottom: 1.5rem;
+  white-space: pre-wrap;
+}
+
+.question-image {
+  margin-bottom: 1.5rem;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #f8fafc;
+}
+
+.question-image img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.option {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 1rem 1.25rem;
+  border: 2px solid #e2e8f0;
+  border-radius: 10px;
+  background: #f8fafc;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-align: left;
+  width: 100%;
+  font-size: 1rem;
+}
+
+.option:hover:not(:disabled) {
+  border-color: #ff9900;
+  background: #fffbeb;
+}
+
+.option.selected {
+  border-color: #ff9900;
+  background: #fffbeb;
+}
+
+.option.correct {
+  border-color: #10b981;
+  background: #d1fae5;
+}
+
+.option.wrong {
+  border-color: #ef4444;
+  background: #fee2e2;
+}
+
+.option:disabled {
+  cursor: default;
+}
+
+.option-checkbox {
+  flex-shrink: 0;
+  color: #94a3b8;
+}
+
+.option.selected .option-checkbox {
+  color: #ff9900;
+}
+
+.option.correct .option-checkbox {
+  color: #10b981;
+}
+
+.option.wrong .option-checkbox {
+  color: #ef4444;
+}
+
+.radio {
+  display: block;
+  width: 20px;
+  height: 20px;
+  border: 2px solid #cbd5e1;
+  border-radius: 50%;
+  background: white;
+  transition: all 0.2s;
+}
+
+.radio-selected {
+  border-color: #ff9900;
+  background: #ff9900;
+  box-shadow: inset 0 0 0 4px white;
+}
+
+.option.correct .radio {
+  border-color: #10b981;
+  background: #10b981;
+  box-shadow: inset 0 0 0 4px white;
+}
+
+.option.wrong .radio {
+  border-color: #ef4444;
+  background: #ef4444;
+  box-shadow: inset 0 0 0 4px white;
+}
+
+.option-label {
+  flex-shrink: 0;
+  font-weight: 600;
+  color: #64748b;
+  min-width: 24px;
+}
+
+.option-text {
+  flex: 1;
+  color: #232f3e;
+  line-height: 1.5;
+}
+
+@media (max-width: 640px) {
+  .question-card {
+    padding: 1.25rem;
+  }
+
+  .question-text {
+    font-size: 1rem;
+  }
+
+  .option {
+    padding: 0.875rem 1rem;
+  }
+}
+
